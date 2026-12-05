@@ -1,10 +1,8 @@
-##Data Mining Practice
+Data Mining Practice
 
-##Studys on "Titanic" dataset with python
+Studys on "Titanic" dataset with python
 
-
-##Installation
-
+#Installation
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
